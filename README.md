@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Louay
 
-<!--
-**louayrashwan/louayrashwan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student focused on Software Development and strong engineering fundamentals.
 
-Here are some ideas to get you started:
+## About Me
+- Building solid foundations in OOP and Algorithms  
+- Interested in Backend Systems  
+- Experienced with C++ and Java  
+- Exploring Embedded Systems (Arduino)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+- **Languages:** C++, Java  
+- **Tools:** Git, Arduino  
+- **Concepts:** OOP, Data Structures, Multithreading, Exception Handling
+
+## Current Focus
+- Advanced Java  
+- Data Structures & Algorithms  
+- Building real-world backend projects  
+
+## Connect With Me
+[LinkedIn](https://www.linkedin.com/in/louay-rashwan-a78778329)
